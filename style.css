@@ -1,21 +1,17 @@
-.cards {
-    display: flex;
-    gap: 20px;
-    /* flex-wrap: wrap; */
+:root {
+    --primary-color: green;
 }
-
 .card{
-    width: 300px;
-    background-color: blue;
-    color: white;
-    padding: 30px;
-    border-radius: 12px;
-    text-align: center;
+
+border: 2px solid var(--primary-color);
 
 }
 
-@media (max-width: 768px) {
-    .cards{
-        flex-direction: column;
-    }
+button{
+    background-color: var(--primary-color);
+    color: white;
+}
+
+a{
+    color: var(--primary-color);
 }
