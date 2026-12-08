@@ -1,17 +1,7 @@
-:root {
-    --primary-color: green;
-}
-.card{
-
-border: 2px solid var(--primary-color);
-
+h1{
+    font-size: clamp(34px, 6vw, 56px);
 }
 
-button{
-    background-color: var(--primary-color);
-    color: white;
-}
-
-a{
-    color: var(--primary-color);
+.card:has(.badge){
+    border: 2px solid blue;
 }
